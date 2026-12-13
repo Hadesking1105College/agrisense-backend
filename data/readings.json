@@ -1,35 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T18:46:08.723Z",
-    "reading_date": "2026-10-06",
-    "location_name": "North Field",
-    "latitude": 28.6139,
-    "longitude": 77.209,
-    "salinity_level": 1.97,
-    "soil_moisture": 39,
-    "rainfall_mm": 0,
-    "temperature_celsius": 28,
-    "humidity_percent": 78,
-    "ndvi_value": 0.805,
-    "risk_level": "low",
-    "data_source": "github_actions"
-  },
-  {
-    "timestamp": "2026-10-06T18:46:08.815Z",
-    "reading_date": "2026-10-06",
-    "location_name": "South Field",
-    "latitude": 13.0827,
-    "longitude": 80.2707,
-    "salinity_level": 2.18,
-    "soil_moisture": 39.9,
-    "rainfall_mm": 0,
-    "temperature_celsius": 29.8,
-    "humidity_percent": 82,
-    "ndvi_value": 0.828,
-    "risk_level": "moderate",
-    "data_source": "github_actions"
-  },
-  {
     "timestamp": "2026-10-06T22:52:59.824Z",
     "reading_date": "2026-10-06",
     "location_name": "North Field",
@@ -7497,6 +7467,36 @@
     "humidity_percent": 75,
     "ndvi_value": 0.797,
     "risk_level": "moderate",
+    "data_source": "github_actions"
+  },
+  {
+    "timestamp": "2026-12-13T20:56:05.994Z",
+    "reading_date": "2026-12-13",
+    "location_name": "North Field",
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "salinity_level": 1.8,
+    "soil_moisture": 43.9,
+    "rainfall_mm": 0,
+    "temperature_celsius": 10.1,
+    "humidity_percent": 98,
+    "ndvi_value": 0.682,
+    "risk_level": "low",
+    "data_source": "github_actions"
+  },
+  {
+    "timestamp": "2026-12-13T20:56:06.090Z",
+    "reading_date": "2026-12-13",
+    "location_name": "South Field",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "salinity_level": 1.81,
+    "soil_moisture": 39,
+    "rainfall_mm": 0,
+    "temperature_celsius": 25.5,
+    "humidity_percent": 87,
+    "ndvi_value": 0.825,
+    "risk_level": "low",
     "data_source": "github_actions"
   }
 ]
